@@ -21,6 +21,9 @@
   <MinVer>7.0.0</MinVer>
   <ExtraSearchTerms>mover cache array progress queue disk activity dashboard</ExtraSearchTerms>
   <Changes>
+    ###2026.12.01a
+    - The bottom of letters like g is no longer cut off in the Moving now title.
+
     ###2026.12.01
     - Shows when Unraid has disabled the mover because a btrfs operation (balance, scrub) is running, with the balance's progress.
 
