@@ -21,6 +21,9 @@
   <MinVer>7.0.0</MinVer>
   <ExtraSearchTerms>mover cache array progress queue disk activity dashboard</ExtraSearchTerms>
   <Changes>
+    ###2026.12.01e
+    - While a btrfs balance has the mover disabled, the graph shows its % done over the last 15 minutes.
+
     ###2026.12.01d
     - The btrfs balance progress says "remaining" instead of "left".
 
