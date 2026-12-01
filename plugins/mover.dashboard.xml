@@ -21,6 +21,9 @@
   <MinVer>7.0.0</MinVer>
   <ExtraSearchTerms>mover cache array progress queue disk activity dashboard</ExtraSearchTerms>
   <Changes>
+    ###2026.12.01
+    - Shows when Unraid has disabled the mover because a btrfs operation (balance, scrub) is running, with the balance's progress.
+
     ###2026.11.26a
     - A small sidecar file that goes with the file being moved is listed by its own name, not under the moving file's title.
 
