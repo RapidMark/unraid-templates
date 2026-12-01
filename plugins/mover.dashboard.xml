@@ -21,6 +21,9 @@
   <MinVer>7.0.0</MinVer>
   <ExtraSearchTerms>mover cache array progress queue disk activity dashboard</ExtraSearchTerms>
   <Changes>
+    ###2026.12.01c
+    - Shorter btrfs line in the Moving now card: just the progress and ETA.
+
     ###2026.12.01b
     - The btrfs operation that disabled the mover now shows in the Moving now card instead of "Nothing moving", with an ETA for a balance.
 
